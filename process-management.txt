@@ -1,6 +1,5 @@
 PROCESS MANAGEMENT SCENERIO
 
-
 I want us to approach this as if you've just been employed as a Junior DevOps Engineer and your team has assigned you responsibility for monitoring an application server.
 Real-world DevOps simulation: Application server troubleshooting.
 
@@ -190,7 +189,6 @@ Look at the following:
 - %MEM
 - load average
 Press q to exit.
-
 
 Step 4: Display the five processes using the most CPU
 *ps aux --sort=-%cpu | head -6
