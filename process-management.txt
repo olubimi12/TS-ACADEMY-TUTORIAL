@@ -1,0 +1,181 @@
+GNU nano 8.6                                                                         process-management.txt
+
+What are we doing?
+- pwd tells us our current working directory.
+- whoami tells us which user is currently logged in.
+- ps aux helps us inspect running processes.
+
+Task 2: Monitor the server
+Execute:
+
+*TOP
+
+we use this command to monitor running processes and resource consumption.
+
+Press q to exit.
+
+CONGRATULATIONS, You just successfully checked your environment and monitored the server.
+
+
+2. Your next assignment: Server health investigation
+Task 02
+ Identify what is happening on the server.
+
+Your team lead has given you access to the server. Your first responsibility is to gather information.
+3. Report back to your team lead
+After executing the commands, I want you to answer these workplace questions:
+1. Which user are you logged in as?
+2. What does ps aux help you investigate?
+3. What information does top provide?
+4. Did you identify any process that appears to be consuming significant resources?
+
+Note your findings somewhere.
+
+
+
+3. Your next workplace assignment
+Task 03
+ Investigating CPU and memory consumption.
+
+Your team lead sends another message:
+Message from your team lead
+
+"Thank you for the initial investigation.
+
+Your company has:
+- Developers who build the application.
+- DevOps engineers who manage deployment and infrastructure.
+- Customers who use the application to make transactions.
+One Monday morning, your manager sends you this message:
+Message from your team lead
+
+"Good morning.
+
+We have received complaints from customers that our application is responding slowly.
+
+Please investigate the application server, check the running processes, identify any possible issues and report your findings.
+
+Let me know what you discover."
+
+SIMULATED WORKPLACE MESSAGE
+
+Your responsibility: Investigate the issue, understand what is happening and recommend the next action.
+2. Your assigned tasks
+We will approach this like a real incident investigation.
+Stage   Your responsibility
+1       Connect to your Linux environment
+2       Check running processes
+3       Monitor CPU and memory usage
+4       Identify the application process
+5       Investigate the process
+6       Take appropriate action
+7       Verify that the issue is resolved
+8       Report your findings
+
+3. Let's begin the practical work
+Before we start, remember that you're currently practising in Git Bash (MINGW64). We'll use commands supported by your environment where possible. Later, we can repeat the exercise in Ubuntu >
+Task 1: Check your environment
+Open your Git Bash terminal and execute:
+
+* PWD
+* WHOAMI
+* PS AUX
+
+What are we doing?
+- pwd tells us our current working directory.
+- whoami tells us which user is currently logged in.
+- ps aux helps us inspect running processes.
+
+Task 2: Monitor the server
+Execute:
+
+*TOP
+
+we use this command to monitor running processes and resource consumption.
+
+Press q to exit.
+
+CONGRATULATIONS, You just successfully checked your environment and monitored the server.
+
+
+2. Your next assignment: Server health investigation
+Task 02
+ Identify what is happening on the server.
+
+Your team lead has given you access to the server. Your first responsibility is to gather information.
+3. Report back to your team lead
+After executing the commands, I want you to answer these workplace questions:
+1. Which user are you logged in as?
+2. What does ps aux help you investigate?
+3. What information does top provide?
+4. Did you identify any process that appears to be consuming significant resources?
+
+Note your findings somewhere.
+
+
+3. Your next workplace assignment
+Task 03
+ Investigating CPU and memory consumption.
+
+Your team lead sends another message:
+Message from your team lead
+
+"Thank you for the initial investigation.
+
+Please check the server's CPU and memory utilisation. We need to know whether the server has sufficient resources to handle the application workload."
+
+Now execute these commands.
+
+Step 1: Check memory usage
+
+*free -h
+
+This shows:
+- Total memory.
+- Used memory.
+- Available memory.
+- Swap memory.
+
+Step 2: Check CPU information
+*lscpu
+
+it will display information about your processor, including the number of CPUs and cores.
+
+Step 3: Monitor processes
+*TOP
+
+Look at the following:
+- %CPU
+- %MEM
+- load average
+Press q to exit.
+
+
+Step 4: Display the five processes using the most CPU
+*ps aux --sort=-%cpu | head -6
+
+it will sort processes by CPU usage, from highest to lowest, and displays the first six lines, including the header
+
+4. Report back to your team lead
+After executing these commands, answer these questions:
+1. How much total RAM does your system have?
+2. How much RAM is currently available?
+3. How many CPUs or cores does your system have?
+4. Which process is consuming the most CPU?
+5. Based on your findings, do you think insufficient CPU or memory could explain the application's slow performance?
+
+
+3. Your next assignment
+Your team lead now wants you to investigate memory usage.
+
+Execute:
+*free -h
+*ps aux --sort=-%mem | head -6
+
+It will identifies processes with the highest memory usage.
+4. Answer these workplace questions
+After running the commands, tell me:
+1. What is the total RAM available on your system?
+2. How much RAM is currently available?
+3. Which process is consuming the most memory?
+4. Is the memory usage high or low based on the available RAM?
